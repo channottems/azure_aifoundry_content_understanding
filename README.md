@@ -1,0 +1,2 @@
+# azure_aifoundry_content_understanding
+All experiments on aifoundry content understanding
